@@ -1,0 +1,8 @@
+# Keep the build context small and avoid copying host-specific files
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+!**/.env.example
+.git
+*.log
